@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>☆소★환☆술★ 이용약관</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; line-height: 1.7; max-width: 760px; margin: 40px auto; padding: 0 20px; color: #222; }
+    h1 { border-bottom: 2px solid #eee; padding-bottom: 10px; }
+    h2 { margin-top: 28px; font-size: 1.2em; }
+    .meta { color: #666; font-size: 0.95em; }
+  </style>
+</head>
+<body>
+  <h1>☆소★환☆술★ 이용약관</h1>
+  <p class="meta"><strong>최종 수정일:</strong> 2026-12-18<br>
+  <strong>애플리케이션 ID:</strong> 1583458274567655457</p>
+
+  <h2>1. 목적 및 적용 범위</h2>
+  <p>본 이용약관은 ☆소★환☆술★(이하 "앱")을 Discord 서버 또는 사용자 환경에서 이용하는 조건과 권리·의무를 정합니다. 앱을 설치하거나 사용하는 경우 본 약관에 동의한 것으로 봅니다.</p>
+
+  <h2>2. 서비스 제공 및 변경</h2>
+  <ul>
+    <li>앱은 Discord 플랫폼 기반의 기능 및 인터랙션을 제공합니다.</li>
+    <li>운영자(또는 소속 팀)는 기능 개선, 점검, 보안 대응을 위해 사전 또는 사후 공지 후 서비스의 일부를 변경·중단할 수 있습니다.</li>
+    <li>Discord 플랫폼 정책에 따라 일부 기능은 제한될 수 있습니다.</li>
+  </ul>
+
+  <h2>3. 이용자의 의무 및 금지 행위</h2>
+  <ul>
+    <li>Discord 개발자 이용 약관, 개발자 정책 및 커뮤니티 가이드라인을 위반하는 행위</li>
+    <li>앱의 정상 작동을 방해하거나 취약점을 탐색·악용하는 행위</li>
+    <li>타인의 권리, 명예, 개인정보를 침해하거나 불법·유해 콘텐츠를 유통하는 행위</li>
+  </ul>
+
+  <h2>4. 지식재산권</h2>
+  <p>앱의 코드, 디자인, 문구 및 관련 자산에 대한 권리는 운영자(또는 정당한 권리자)에게 있으며, Discord 상표 및 플랫폼 자산에 대한 권리는 Discord에 있습니다.</p>
+
+  <h2>5. 면책 및 책임 제한</h2>
+  <ul>
+    <li>앱은 "있는 그대로(AS-IS)" 제공되며, 특정 목적에 대한 적합성이나 무중단 운영을 보증하지 않습니다.</li>
+    <li>이용자의 귀책사유, Discord 서버·API 장애, 외부 요인으로 발생한 손해에 대해서는 법령이 허용하는 범위 내에서 책임을 지지 않습니다.</li>
+  </ul>
+
+  <h2>6. 개인정보 처리</h2>
+  <p>개인정보 및 메시지·상호작용 데이터의 처리 기준은 별도의 개인정보 보호 정책을 따릅니다.</p>
+
+  <h2>7. 약관의 변경 및 문의</h2>
+  <ul>
+    <li>본 약관은 필요 시 개정될 수 있으며, 변경 사항은 공개 페이지 또는 안내 채널을 통해 공지합니다.</li>
+    <li>문의: suhaover@gmail.com</li>
+  </ul>
+</body>
+</html>
